@@ -36,14 +36,5 @@ Actualmente se encuentra en la **versión 2.0.0**.
 
 ---
 
-## 🔄 Estrategia de Desarrollo
-
-- Se siguen **sprints** de 2 semanas.  
-- Cada versión tiene su propio **tag semántico** (`v1.0.0`, `v2.0.0`, etc.).  
-- Se aplican ramas por feature (`feature/chat`, `feature/tflite`, etc.).  
-- Se usa **GitHub Actions** para pruebas automáticas e integración continua.  
-
----
-
 ➡️ **Volver al inicio:** [Home](./Home)  
 ➡️ **Ver tecnologías:** [Tecnologías](./Tecnologias)
